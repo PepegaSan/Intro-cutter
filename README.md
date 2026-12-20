@@ -30,4 +30,4 @@ Then open `start_intro_cutter_gui.bat`.
 
 ## License
 
-MIT
+This project is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
